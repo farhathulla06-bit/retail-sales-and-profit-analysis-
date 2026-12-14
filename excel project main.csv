@@ -1,0 +1,24 @@
+city,Sum of Sales_Amount_INR,,Row Labels,Sum of Sales_Amount_INR,,products,Sum of Quantity
+Ahmedabad,52284602.29,,Charger,4367306.83,,Charger,2925
+Bengaluru,54585113.41,,Headphones,10646314.2,,Headphones,3043
+Chennai,59980725.8,,Keyboard,8004105.35,,Keyboard,3192
+Delhi,52107054.48,,Laptop,159414366.5,,Laptop,2914
+Hyderabad,54739782.62,,Mobile,70282913.93,,Mobile,3188
+Kolkata,52103215.94,,Monitor,39962296.19,,Monitor,2843
+Mumbai,59048256.51,,Mouse,3674538.32,,Mouse,3060
+Pune,58754066.33,,Printer,37745356.27,,Printer,3138
+Grand Total,443602817.4,,Smartwatch,22940765.29,,Smartwatch,2869
+,,,Tablet,86564854.54,,Tablet,2888
+,,,Grand Total,443602817.4,,Grand Total,30060
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Row Labels,Sum of Sales_Amount_INR,,Row Labels,Sum of Sales_Amount_INR,,,
+Cash,86043577.76,,2025,244696305.7,,,
+Credit Card,90051056.8,,2026,198906511.7,,,
+Debit Card,90205163.22,,Grand Total,443602817.4,,,
+Net Banking,85188307.42,,,,,,
+UPI,92114712.18,,,,,,
+Grand Total,443602817.4,,,,,,
